@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriEquilíbrio - Consultoria Nutricional Online Personalizada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['Outfit', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Outfit', sans-serif; }
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@keyframes fade-in { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+.animate-fade-in { animation: fade-in 0.8s ease-out forwards; }
+    </style>
+</head>
+<body>
+    
+<body class="font-outfit antialiased text-gray-800">
+  <style>
+    .animated-gradient {
+      background-size: 200% 200%;
+      animation: gradient-animation 10s ease infinite;
+    }
+
+    @keyframes gradient-animation {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+  </style>
+  <header id="navbar" class="sticky top-0 z-50 backdrop-blur-md bg-white/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <svg class="w-8 h-8 text-emerald-600" fill="currentColor" viewBox="0 0 24 24">
+          <path
+            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2h1v-4h-3c-1.1 0-2-.9-2-2V8h4V5h-2V3.07c3.95.49 7 3.85 7 7.93 0 .62-.08 1.21-.21 1.79L15 9v-1c0-1.1-.9-2-2-2h-1v4h3c1.1 0 2 .9 2 2v4h-4v3.93z"
+          />
+        </svg>
+        <span class="text-xl font-bold">NutriEquilíbrio</span>
+      </div>
+      <nav class="hidden md:flex space-x-8">
+        <a href="#hero-section" class="text-gray-600 hover:text-emerald-600 transition-colors">Início</a>
+        <a href="#features-section" class="text-gray-600 hover:text-emerald-600 transition-colors">Como Funciona</a>
+        <a href="#testimonials-section" class="text-gray-600 hover:text-emerald-600 transition-colors">Depoimentos</a>
+        <a href="#faq-section" class="text-gray-600 hover:text-emerald-600 transition-colors">FAQ</a>
+      </nav>
+      <a
+        href="#cta-section"
+        class="px-6 py-3 bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-xl shadow-lg hover:shadow-xl transition-all font-semibold transform hover:-translate-y-1"
+      >
+        Agende sua Consulta
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero-section" class="bg-emerald-50 py-20 md:py-28 lg:py-32 animate-fade-in">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-12"
+      >
+        <div class="lg:w-3/5 text-center lg:text-left">
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-gray-900">
+            Perca peso com um plano alimentar que se adapta à sua rotina — não o contrário.
+          </h1>
+          <p class="text-lg text-gray-600 leading-relaxed mb-8">
+            Emagreça de forma saudável, sem dietas malucas, aprendendo a comer bem na sua rotina corrida. Diga adeus ao
+            efeito sanfona.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a
+              href="#cta-section"
+              class="px-8 py-4 bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-xl shadow-lg hover:shadow-xl transition-all font-semibold transform hover:-translate-y-1"
+            >
+              Quero Começar Agora
+            </a>
+            <a
+              href="#features-section"
+              class="px-8 py-4 border-2 border-emerald-500 text-emerald-600 rounded-xl hover:bg-emerald-50 transition-all font-semibold transform hover:-translate-y-1"
+            >
+              Como Funciona?
+            </a>
+          </div>
+        </div>
+        <div class="lg:w-2/5">
+          <img
+            src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=800&fit=crop"
+            alt="Mulher sorrindo e comendo salada, representando alimentação saudável e bem-estar"
+            class="rounded-3xl shadow-2xl object-cover w-full h-auto"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="secondary-hero-section" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-8">
+          Já ajudamos centenas de mulheres a transformarem sua relação com a comida:
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="p-6 bg-emerald-50 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+            <p class="text-4xl font-bold text-emerald-600 mb-2">+500</p>
+            <p class="text-lg text-gray-700">Mulheres transformadas</p>
+          </div>
+          <div class="p-6 bg-emerald-50 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+            <p class="text-4xl font-bold text-emerald-600 mb-2">98%</p>
+            <p class="text-lg text-gray-700">Satisfação de pacientes</p>
+          </div>
+          <div class="p-6 bg-emerald-50 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+            <p class="text-4xl font-bold text-emerald-600 mb-2">Sem dietas</p>
+            <p class="text-lg text-gray-700">Restritivas e genéricas</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features-section" class="py-16 md:py-24 lg:py-32 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          Você já tentou de tudo para emagrecer e se sente frustrada?
+        </h2>
+        <p class="text-lg text-gray-600 leading-relaxed mb-12 max-w-3xl mx-auto">
+          Nós entendemos. A jornada de emagrecimento pode ser desafiadora, mas você não precisa passar por isso
+          sozinha.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 flex flex-col items-center text-center">
+            <svg class="w-12 h-12 text-emerald-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+              />
+            </svg>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">Dietas que não funcionam</h3>
+            <p class="text-gray-600">Cansada do efeito sanfona e de restrições que te deixam infeliz e sem resultados duradouros?</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 flex flex-col items-center text-center">
+            <svg class="w-12 h-12 text-emerald-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+              />
+            </svg>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">Falta de tempo e rotina corrida</h3>
+            <p class="text-gray-600">Dificuldade em encaixar uma alimentação saudável na sua agenda apertada? Nós te ajudamos!</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow p-6 md:p-8 flex flex-col items-center text-center">
+            <svg class="w-12 h-12 text-emerald-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"
+              />
+            </svg>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">Confusão com tanta informação</h3>
+            <p class="text-gray-600">Perdida com dicas contraditórias da internet? Tenha orientação profissional de verdade.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="content-section-5" class="py-16 md:py-24 lg:py-32 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Como funciona a Consultoria Nutricional Online?</h2>
+        <p class="text-lg text-gray-600 leading-relaxed mb-12 max-w-3xl mx-auto">
+          Um método simples e eficaz para você alcançar seus objetivos de forma sustentável.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+          <div class="absolute hidden lg:block h-1 bg-emerald-200 top-1/4 left-1/4 right-1/4 transform -translate-y-1/2"></div>
+          <div class="relative flex flex-col items-center p-6 md:p-8 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-3xl font-bold mb-4 z-10">
+              1
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">Agende sua Consulta</h3>
+            <p class="text-gray-600">Escolha o melhor horário para seu primeiro contato e vamos conversar sobre seus objetivos.</p>
+          </div>
+          <div class="relative flex flex-col items-center p-6 md:p-8 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-3xl font-bold mb-4 z-10">
+              2
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">Avaliação Completa</h3>
+            <p class="text-gray-600">Analisaremos seu histórico, rotina, preferências e exames para entender VOCÊ por completo.</p>
+          </div>
+          <div class="relative flex flex-col items-center p-6 md:p-8 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-3xl font-bold mb-4 z-10">
+              3
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">Plano Alimentar Personalizado</h3>
+            <p class="text-gray-600">Receba um plano flexível, sem restrições exageradas, feito para se adaptar à SUA vida.</p>
+          </div>
+          <div class="relative flex flex-col items-center p-6 md:p-8 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-3xl font-bold mb-4 z-10">
+              4
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">Acompanhamento e Ajustes</h3>
+            <p class="text-gray-600">Suporte contínuo via WhatsApp e consultas de acompanhamento para ajustar o plano conforme sua evolução.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials-section" class="py-16 md:py-24 lg:py-32 bg-emerald-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12">
+          Quem já transformou sua vida com a NutriEquilíbrio:
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white rounded-2xl shadow-lg p-8 relative flex flex-col items-center text-center">
+            <span class="absolute top-4 left-4 text-6xl text-emerald-200 font-serif">“</span>
+            <img
+              src="https://i.pravatar.cc/100?img=17"
+              alt="Avatar de Maria Silva"
+              class="w-20 h-20 rounded-full object-cover mb-4 ring-4 ring-emerald-100"
+            />
+            <p class="text-gray-700 italic mb-4">
+              "Finalmente encontrei um plano que funciona de verdade! Emagreci 8kg em 3 meses sem sofrimento e aprendi
+              a comer sem culpa."
+            </p>
+            <div class="text-yellow-500 flex gap-1 mb-2">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="font-semibold text-gray-900">Maria Silva</p>
+            <p class="text-sm text-gray-500">Designer Gráfica</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-lg p-8 relative flex flex-col items-center text-center">
+            <span class="absolute top-4 left-4 text-6xl text-emerald-200 font-serif">“</span>
+            <img
+              src="https://i.pravatar.cc/100?img=33"
+              alt="Avatar de Ana Paula"
+              class="w-20 h-20 rounded-full object-cover mb-4 ring-4 ring-emerald-100"
+            />
+            <p class="text-gray-700 italic mb-4">
+              "Minha rotina é uma loucura, mas o plano se encaixou perfeitamente. Estou com mais energia e me sinto
+              muito mais leve!"
+            </p>
+            <div class="text-yellow-500 flex gap-1 mb-2">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="font-semibold text-gray-900">Ana Paula</p>
+            <p class="text-sm text-gray-500">Analista Financeira</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow-lg p-8 relative flex flex-col items-center text-center">
+            <span class="absolute top-4 left-4 text-6xl text-emerald-200 font-serif">“</span>
+            <img
+              src="https://i.pravatar.cc/100?img=49"
+              alt="Avatar de Camila Rocha"
+              class="w-20 h-20 rounded-full object-cover mb-4 ring-4 ring-emerald-100"
+            />
+            <p class="text-gray-700 italic mb-4">
+              "Acompanhamento super atencioso e o plano é muito flexível. Consegui mudar meus hábitos sem abrir mão do
+              que gosto!"
+            </p>
+            <div class="text-yellow-500 flex gap-1 mb-2">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.783.57-1.838-.197-1.538-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.929 8.72c-.783-.57-.381-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="font-semibold text-gray-900">Camila Rocha</p>
+            <p class="text-sm text-gray-500">Empreendedora</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq-section" class="py-16 md:py-24 lg:py-32 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12">Dúvidas Frequentes</h2>
+        <div class="space-y-6 text-left">
+          <div class="bg-gray-50 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <h3 class="font-semibold text-lg text-gray-900 mb-2">O atendimento é 100% online?</h3>
+            <p class="text-gray-700 leading-relaxed">
+              Sim! Toda a consultoria é realizada de forma online, com videochamadas flexíveis e acompanhamento via
+              WhatsApp, para se adaptar à sua rotina, onde quer que você esteja.
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <h3 class="font-semibold text-lg text-gray-900 mb-2">Preciso cortar tudo que gosto de comer?</h3>
+            <p class="text-gray-700 leading-relaxed">
+              De jeito nenhum! Nosso foco é na reeducação alimentar e na flexibilidade. Você aprenderá a fazer escolhas
+              inteligentes e a incluir seus alimentos preferidos de forma equilibrada, sem proibições radicais.
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <h3 class="font-semibold text-lg text-gray-900 mb-2">Quanto tempo para ver resultados?</h3>
+            <p class="text-gray-700 leading-relaxed">
+              Os resultados variam de pessoa para pessoa, mas muitos pacientes já notam mudanças na energia e no bem-estar
+              nas primeiras semanas. O emagrecimento saudável é um processo gradual e sustentável.
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow">
+            <h3 class="font-semibold text-lg text-gray-900 mb-2">Já tentei de tudo, será que funciona para mim?</h3>
+            <p class="text-gray-700 leading-relaxed">
+              Nossa abordagem é totalmente personalizada. Ao invés de dietas genéricas, criamos um plano que considera
+              sua história, suas dificuldades e seus objetivos, garantindo uma solução adaptada e eficaz para você.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta-section" class="py-20 md:py-28 lg:py-32 bg-gradient-to-r from-emerald-600 to-teal-600 animated-gradient text-white text-center">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+          Chega de dietas frustrantes. Comece sua transformação hoje!
+        </h2>
+        <p class="text-xl leading-relaxed mb-10 opacity-90">
+          Tenha um plano alimentar que respeita sua rotina e te ensina a comer bem para sempre.
+        </p>
+        <a
+          href="#navbar"
+          class="px-10 py-5 bg-white text-emerald-700 rounded-xl shadow-2xl hover:bg-gray-100 transition-all font-bold text-lg transform hover:-translate-y-1 inline-block"
+        >
+          Agende Sua Consulta Personalizada
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer-section" class="bg-gray-800 text-gray-300 py-12 md:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="col-span-full md:col-span-1">
+        <div class="flex items-center gap-2 mb-4">
+          <svg class="w-8 h-8 text-emerald-400" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2h1v-4h-3c-1.1 0-2-.9-2-2V8h4V5h-2V3.07c3.95.49 7 3.85 7 7.93 0 .62-.08 1.21-.21 1.79L15 9v-1c0-1.1-.9-2-2-2h-1v4h3c1.1 0 2 .9 2 2v4h-4v3.93z"
+            />
+          </svg>
+          <span class="text-2xl font-bold text-white">NutriEquilíbrio</span>
+        </div>
+        <p class="text-gray-400 leading-relaxed">
+          Sua jornada para uma vida mais saudável e equilibrada começa aqui.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Navegação</h4>
+        <ul class="space-y-2">
+          <li><a href="#hero-section" class="hover:text-white transition-colors">Início</a></li>
+          <li><a href="#features-section" class="hover:text-white transition-colors">Como Funciona</a></li>
+          <li><a href="#testimonials-section" class="hover:text-white transition-colors">Depoimentos</a></li>
+          <li><a href="#faq-section" class="hover:text-white transition-colors">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Serviços</h4>
+        <ul class="space-y-2">
+          <li><a href="#cta-section" class="hover:text-white transition-colors">Consultoria Online</a></li>
+          <li><a href="#cta-section" class="hover:text-white transition-colors">Planos Personalizados</a></li>
+          <li><a href="#cta-section" class="hover:text-white transition-colors">Acompanhamento</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-4">Contato</h4>
+        <ul class="space-y-2">
+          <li><a href="mailto:contato@nutriequilibrio.com" class="hover:text-white transition-colors">contato@nutriequilibrio.com</a></li>
+          <li><a href="tel:+5511987654321" class="hover:text-white transition-colors">+55 (11) 98765-4321</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 border-t border-gray-700 pt-8 text-center text-gray-500">
+      <p>&copy; 2024 NutriEquilíbrio. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+
+</body>
+</html>
